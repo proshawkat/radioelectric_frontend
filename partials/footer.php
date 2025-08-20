@@ -1,0 +1,164 @@
+<footer>
+    <div class="grid-rows">
+        <div class="grid-row grid-row-1">
+            <div class="grid-cols">
+                <div class="grid-col grid-col-1">
+                    <div class="grid-items">
+                        <div class="grid-item grid-item-1">
+                            <div class="module title-module module-title-311">
+                                <div class="title-wrapper">
+                                    <h3>Service</h3>
+                                    <div class="title-divider"></div>
+                                    <div class="subtitle"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid-item grid-item-2">
+                            <div class="module module-info_blocks module-info_blocks-305">
+                                <div class="module-body">
+                                    <div class="module-item module-item-1 info-blocks info-blocks-icon">
+                                        <a href="tel:01722437801" class="info-block">
+                                            <div class="info-block-content">
+                                                <div class="info-block-title">9am - 12pm</div>
+                                                <div class="info-block-text">01722437801</div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="module-item module-item-2 info-blocks info-blocks-icon">
+                                        <a href="mailto:service@citytechbd.com" class="info-block">
+                                            <div class="info-block-content">
+                                                <div class="info-block-title">E-mail Us:</div>
+                                                <div class="info-block-text">service@citytechbd.com</div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid-col grid-col-2">
+                    <div class="grid-items">
+                        <div class="grid-item grid-item-1">
+                            <div class="links-menu links-menu-72">
+                                <h3 class="title module-title closed">Custom Links</h3>
+                                <ul class="module-body">
+                                    <li class="menu-item links-menu-item links-menu-item-1">
+                                        <a href="https://www.citytechbd.com/about_us">
+                                            <span class="links-text">About Us</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="menu-item links-menu-item links-menu-item-2">
+                                        <a href="https://www.citytechbd.com/delivery">
+                                            <span class="links-text">Delivery</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="menu-item links-menu-item links-menu-item-3">
+                                        <a href="https://www.citytechbd.com/index.php?route=information/contact">
+                                            <span class="links-text">Contact</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="menu-item links-menu-item links-menu-item-4">
+                                        <a href="https://www.citytechbd.com/index.php?route=account/return">
+                                            <span class="links-text">Returns</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="menu-item links-menu-item links-menu-item-5">
+                                        <a href="Brands">
+                                            <span class="links-text">Brands</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="menu-item links-menu-item links-menu-item-6">
+                                        <a href="https://www.citytechbd.com/index.php?route=account/account">
+                                            <span class="links-text">My Accounts</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="menu-item links-menu-item links-menu-item-7">
+                                        <a href="https://www.citytechbd.com/privacy">
+                                            <span class="links-text">Privacy Policy</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="menu-item links-menu-item links-menu-item-8">
+                                        <a href="https://www.citytechbd.com/terms">
+                                            <span class="links-text">Terms and Conditions</span>
+                                        </a>
+                                    </li>
+
+                                    <li class="menu-item links-menu-item links-menu-item-9">
+                                        <a href="https://www.citytechbd.com/blog">
+                                            <span class="links-text">Blog</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid-col grid-col-3">
+                    <div class="grid-items">
+                        <div class="grid-item grid-item-1">
+                            <div class="module title-module module-title-312">
+                                <div class="title-wrapper">
+                                    <h3>Stay Connected</h3>
+                                    <div class="title-divider"></div>
+                                    <div class="subtitle">
+                                        <a href="https://goo.gl/maps/kgLgZk44h1Agf4Dh8" target="_blank">
+                                            Ibrahim Electrict &amp; Electronics Market (Level-3) 124 BCC Road (Near Chandpur Tower &amp; Al Zafor Market) Nawabpur, Dhaka-1203
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid-item grid-item-2">
+                            <div class="icons-menu icons-menu-61">
+                                <ul>
+                                    <li class="menu-item icons-menu-item icons-menu-item-1 icon-menu-icon">
+                                        <a data-toggle="tooltip" data-tooltip-class="icons-menu-tooltip-61" data-placement="top" title="" href="https://www.facebook.com/citytech.bd/" target="_blank" data-original-title="Facebook">
+                                            <span class="links-text">Facebook</span>
+                                        </a>
+                                    </li>
+                                    <li class="menu-item icons-menu-item icons-menu-item-2 icon-menu-icon">
+                                        <a data-toggle="tooltip" data-tooltip-class="icons-menu-tooltip-61" data-placement="top" title="" href="https://wa.me/8801722437801" target="_blank" data-original-title="Whatsapp">
+                                            <span class="links-text">Whatsapp</span>
+                                        </a>
+                                    </li>
+                                    <li class="menu-item icons-menu-item icons-menu-item-3 icon-menu-icon">
+                                        <a data-toggle="tooltip" data-tooltip-class="icons-menu-tooltip-61" data-placement="top" title="" href="#" data-original-title="YouTube">
+                                            <span class="links-text">YouTube</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="grid-row grid-row-2">
+            <div class="grid-cols">
+                <div class="grid-col grid-col-1">
+                    <div class="grid-items">
+                        <div class="grid-item grid-item-1">
+                            <div class="links-menu links-menu-77">
+                                <ul class="module-body">
+                                    <li class="menu-item links-menu-item links-menu-item-1">
+                                        <a>
+                                            <span class="links-text">Copyright © 2022, Citytech BD, All Rights Reserved</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
