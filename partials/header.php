@@ -232,10 +232,56 @@
                     </a>
                     <div id="cart-content" class="dropdown-menu cart-content j-dropdown">
                         <ul>
+                            <li class="cart-products">
+                                <table class="table">
+                                    <tbody>
+                                        <tr>
+                                            <td class="text-center td-image">
+                                                <a href="https://www.citytechbd.com/Autonics-Temperature-Controller-Autonics-TCN4S-24R">
+                                                    <img
+                                                        src="https://www.citytechbd.com/image/cache/catalog/Autonics-Temperature-Controller-Autonics-TCN4S-24R-price-in-bd-citytech-bd-60x60.JPG"
+                                                        alt="Autonics Temperature Controller Autonics TCN4S-24R"
+                                                        title="Autonics Temperature Controller Autonics TCN4S-24R"
+                                                    />
+                                                </a>
+                                            </td>
+                                            <td class="text-left td-name"><a href="https://www.citytechbd.com/Autonics-Temperature-Controller-Autonics-TCN4S-24R">Autonics Temperature Controller Autonics TCN4S-24R</a><br /></td>
+                                            <td class="text-right td-qty">x 1</td>
+                                            <td class="text-right td-total">2,745৳</td>
+                                            <td class="text-center td-remove">
+                                                <button type="button" onclick="cart.remove('17020');" title="Remove" class="cart-remove"><i class="fa fa-times-circle"></i></button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </li>
+                            <li class="cart-totals">
+                                <div>
+                                    <table class="table table-bordered">
+                                        <tbody>
+                                            <tr>
+                                                <td class="text-right td-total-title">Sub-Total</td>
+                                                <td class="text-right td-total-text">2,745৳</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="text-right td-total-title">Total</td>
+                                                <td class="text-right td-total-text">2,745৳</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <div class="cart-buttons">
+                                        <a class="btn-cart btn" href="https://www.citytechbd.com/index.php?route=checkout/cart"><i class="fa"></i><span>View Cart</span></a>
+                                        <a class="btn-checkout btn" href="https://www.citytechbd.com/index.php?route=checkout/checkout"><i class="fa"></i><span>Checkout</span></a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <!-- <ul>
                             <li>
                                 <p class="text-center cart-empty">Your shopping cart is empty!</p>
                             </li>
-                        </ul>
+                        </ul> -->
                     </div>
                 </div>
             </div>
