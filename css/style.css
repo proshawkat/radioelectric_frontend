@@ -1,0 +1,188 @@
+.modal-dialog {
+    position: relative;
+    top: 20%;
+    transform: translateY(-50%);
+    margin: 0 auto;
+}
+.modal-header{
+    border-bottom: 0;
+}
+.modal .close {
+    border-radius: 50% !important;
+}
+.modal-img-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+}
+
+.modal-img-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+.modal>.close {
+    background: rgba(39, 124, 217, 1);
+}
+.modal-body .button-group-page .wishlist-compare {
+    margin-left: unset!important;
+    margin: 10px auto;
+}
+.modal .product-info .button-group-page .btn-wishlist{
+    margin-left: 0 !important;
+}
+a.truncate-text {
+  display: inline-block !important;
+  max-width: 300px !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+.main-products{
+    margin-bottom: 3rem;
+}
+
+.filter-price .range-slider {
+    position: relative;
+    width: auto;
+    margin: 10px auto;
+    height: 10px;
+  }
+
+.filter-price .range-slider input[type=range] {
+    position: absolute;
+    width: 100%;
+    pointer-events: none;
+    -webkit-appearance: none;
+    background: none;
+    height: 10px;
+    top: 18px;
+}
+
+.filter-price .range-slider input[type=range]::-webkit-slider-thumb {
+    pointer-events: all;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: orange;
+    cursor: pointer;
+    -webkit-appearance: none;
+    margin-top: -5px;
+}
+
+.filter-price .slider-track {
+    position: absolute;
+    height: 5px;
+    width: 100%;
+    background: #ddd;
+    border-radius: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.filter-price .inputs {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    width: auto;
+}
+
+.filter-price .inputs .input-wrapper {
+    position: relative;
+    width: 45%;
+}
+
+.filter-price .inputs input {
+    width: 100%;
+    text-align: center;
+    padding-left: 20px;
+    height: 35px;
+    font-size: 14px;
+}
+
+.filter-price .inputs .input-wrapper span {
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    font-weight: bold;
+    font-size: 14px;
+}
+#content{
+    padding-bottom: 8rem;
+}
+.layout-2 .title.page-title {
+    font-size: 20px;
+    color: rgba(0, 0, 0, 1);
+    font-weight: 400;
+    text-align: left;
+    text-transform: capitalize;
+    border-width: 0px;
+    border-top-width: 0px;
+    border-right-width: 0px;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+    border-style: none;
+    border-color: rgba(0, 0, 0, 0);
+    padding: 0px;
+    padding-top: 0px;
+    padding-right: 0px;
+    padding-bottom: 0px;
+    padding-left: 0px;
+    margin: 0px;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: 10px;
+    margin-left: 0px;
+    text-align: left;
+}
+.grid-item-306-1-1-1{
+    padding: 0 10px;
+    padding-right: 20px;
+}
+.module-title-311, .module-title-312{
+    margin-left: 0;
+}
+.links-menu-72, .module-title-312{
+    margin-top: 15px;
+}
+.accordion-menu-126.accordion-menu .j-menu>li>a {
+    font-size: 13px;
+    color: rgba(109, 118, 125, 1);
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 6px;
+    padding-right: 0px;
+    padding-left: 0px;
+}
+.accordion-menu-126.accordion-menu .j-menu>li>a:hover {
+    color: rgba(231, 61, 80, 1);
+}
+.my-orders, .my-newsletter{
+    margin-top: 20px;
+}
+.account-list>li.edit-rewards>a::before,
+.account-list>li.edit-order>a::before,
+.account-list>li.edit-address>a::before{
+    content: none !important;
+}
+.account-list>li.edit-rewards>a svg,
+.account-list>li.edit-order>a svg,
+.account-list>li.edit-address>a svg{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+@media (max-width: 767px), (max-height: 600px) {
+    .modal-dialog {
+        top: 10%;
+        transform: none;
+    }
+    .product-info{
+        padding-bottom: 10rem;
+        min-height: 350px;
+    }
+    .product-info .product-details .button-group-page .wishlist-compare{
+        margin-top: 10px;
+    }
+}

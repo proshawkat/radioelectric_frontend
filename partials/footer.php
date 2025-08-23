@@ -1,8 +1,8 @@
 <footer>
     <div class="grid-rows">
         <div class="grid-row grid-row-1">
-            <div class="grid-cols">
-                <div class="grid-col grid-col-1">
+            <div class="row">
+                <div class="col-sm-4">
                     <div class="grid-items">
                         <div class="grid-item grid-item-1">
                             <div class="module title-module module-title-311">
@@ -37,7 +37,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="grid-col grid-col-2">
+                <div class="col-sm-4">
                     <div class="grid-items">
                         <div class="grid-item grid-item-1">
                             <div class="links-menu links-menu-72">
@@ -101,7 +101,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="grid-col grid-col-3">
+                <div class="col-sm-4">
                     <div class="grid-items">
                         <div class="grid-item grid-item-1">
                             <div class="module title-module module-title-312">

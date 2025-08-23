@@ -152,31 +152,17 @@
                                             <div class="product-layout">
                                                 <div class="side-product">
                                                     <div class="image">
-                                                        <a href="https://www.citytechbd.com/zfx-p1007-speed-controller-regulator-switch-single-phase-reduction-motor-fan-220v-500w" class="product-img">
+                                                        <a href="#" class="product-img">
                                                             <img
                                                                 src="https://www.citytechbd.com/image/cache/catalog/zfx-p1007-speed-controller-regulator-switch-single-phase-reduction-motor-fan-220v-500w-in-bd-60x60w.png"
-                                                                srcset="
-                                                                    https://www.citytechbd.com/image/cache/catalog/zfx-p1007-speed-controller-regulator-switch-single-phase-reduction-motor-fan-220v-500w-in-bd-60x60w.png   1x,
-                                                                    https://www.citytechbd.com/image/cache/catalog/zfx-p1007-speed-controller-regulator-switch-single-phase-reduction-motor-fan-220v-500w-in-bd-120x120w.png 2x
-                                                                "
-                                                                width="60"
-                                                                height="60"
-                                                                alt="ZFX-P1007 Speed Controller Regulator Switch single-phase reduction motor fan 220V 500W"
-                                                                title="ZFX-P1007 Speed Controller Regulator Switch single-phase reduction motor fan 220V 500W"
+                                                                srcset=" https://www.citytechbd.com/image/cache/catalog/zfx-p1007-speed-controller-regulator-switch-single-phase-reduction-motor-fan-220v-500w-in-bd-60x60w.png   1x, https://www.citytechbd.com/image/cache/catalog/zfx-p1007-speed-controller-regulator-switch-single-phase-reduction-motor-fan-220v-500w-in-bd-120x120w.png 2x" width="60" height="60" alt=""
+                                                                title=""
                                                                 class="img-first"
                                                             />
                                                         </a>
 
                                                         <div class="quickview-button">
-                                                            <a
-                                                                class="btn btn-quickview"
-                                                                data-toggle="tooltip"
-                                                                data-tooltip-class="module-side_products-151 quickview-tooltip"
-                                                                data-placement="top"
-                                                                title=""
-                                                                onclick="quickview('2200')"
-                                                                data-original-title="Quickview"
-                                                            >
+                                                            <a class="btn btn-quickview" title="Quickview" data-original-title="Quickview" data-placement="top" data-toggle="modal"  data-target="#quickViewModal-2200">
                                                                 <span class="btn-text">Quickview</span>
                                                             </a>
                                                         </div>
@@ -184,7 +170,7 @@
 
                                                     <div class="caption">
                                                         <div class="name">
-                                                            <a href="https://www.citytechbd.com/zfx-p1007-speed-controller-regulator-switch-single-phase-reduction-motor-fan-220v-500w">
+                                                            <a href="#">
                                                                 ZFX-P1007 Speed Controller Regulator Switch single-phase reduction motor fan 220V 500W
                                                             </a>
                                                         </div>
@@ -192,56 +178,10 @@
                                                         <div class="price">
                                                             <span class="price-normal">1,449৳</span>
                                                         </div>
-
-                                                        <div class="rating no-rating">
-                                                            <div class="rating-stars">
-                                                                <span class="fa fa-stack"><i class="fa fa-star-o fa-stack-2x"></i></span>
-                                                                <span class="fa fa-stack"><i class="fa fa-star-o fa-stack-2x"></i></span>
-                                                                <span class="fa fa-stack"><i class="fa fa-star-o fa-stack-2x"></i></span>
-                                                                <span class="fa fa-stack"><i class="fa fa-star-o fa-stack-2x"></i></span>
-                                                                <span class="fa fa-stack"><i class="fa fa-star-o fa-stack-2x"></i></span>
-                                                            </div>
-                                                        </div>
-
-                                                        <div class="button-group">
-                                                            <a
-                                                                class="btn btn-cart"
-                                                                data-toggle="tooltip"
-                                                                data-tooltip-class="module-side_products-151 cart-tooltip"
-                                                                data-placement="top"
-                                                                title=""
-                                                                onclick="cart.add('2200', $(this).closest('.product-thumb').find('.button-group input[name=\'quantity\']').val());"
-                                                                data-loading-text="&lt;span class='btn-text'&gt;Add to Cart&lt;/span&gt;"
-                                                                data-original-title="Add to Cart"
-                                                            >
-                                                                <span class="btn-text">Add to Cart</span>
-                                                            </a>
-                                                            <a
-                                                                class="btn btn-wishlist"
-                                                                data-toggle="tooltip"
-                                                                data-tooltip-class="module-side_products-151 wishlist-tooltip"
-                                                                data-placement="top"
-                                                                title=""
-                                                                onclick="wishlist.add('2200')"
-                                                                data-original-title="Add to Wish List"
-                                                            >
-                                                                <span class="btn-text">Add to Wish List</span>
-                                                            </a>
-                                                            <a
-                                                                class="btn btn-compare"
-                                                                data-toggle="tooltip"
-                                                                data-tooltip-class="module-side_products-151 compare-tooltip"
-                                                                data-placement="top"
-                                                                title=""
-                                                                onclick="compare.add('2200')"
-                                                                data-original-title="Compare this Product"
-                                                            >
-                                                                <span class="btn-text">Compare this Product</span>
-                                                            </a>
-                                                        </div>
                                                     </div>
                                                 </div>
                                             </div>
+                                            
                                         </div>
                                     </div>
                                 </div>

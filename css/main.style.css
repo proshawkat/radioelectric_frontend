@@ -1398,14 +1398,11 @@ fieldset + fieldset {
         border-style: inherit; }
         .stepper span i:first-of-type::before {
           font-family: icomoon;
-          content: "\e93e";
-          -webkit-transform: rotate(90deg);
-                  transform: rotate(90deg); }
+          content: "\f106";}
       .stepper span i:last-of-type::before {
         font-family: icomoon;
-        content: "\e93f";
-        -webkit-transform: rotate(90deg);
-                transform: rotate(90deg); }
+        content: "\f107";
+      }
 
 a :active, button :active, .btn :active {
   opacity: .9; }
@@ -1799,14 +1796,8 @@ https://www.journal-theme.com/
 /******************************
  Login Page
 *******************************/
-.login-box {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex; }
-  .login-box > div {
-    width: 100%;
-    width: -webkit-fill-available;
-    width: -moz-available; }
+
+  
   .login-box .login-box .form-group {
     -ms-flex-wrap: wrap;
         flex-wrap: wrap; }
@@ -2756,7 +2747,9 @@ https://www.journal-theme.com/
       display: block;
       text-align: center; }
   .product-thumb .stepper {
-    height: auto; }
+    height: auto;
+    margin-right: 10px; 
+  }
   .product-thumb .description {
     margin: 0 0 auto 0; }
   .product-thumb .price > div {
@@ -6701,7 +6694,6 @@ html[dir='rtl'] .reset-filter.btn {
     padding-bottom: 10px; }
   .module-filter .range-slider {
     min-height: 40px;
-    top: -18px;
     position: relative; }
   .module-filter .irs {
     height: auto; }
@@ -9396,3 +9388,8 @@ html[dir='rtl'] .popup-close {
   min-height: 48px; }
 
 /*# sourceMappingURL=style.css.map */
+.accordion-menu-126>.j-menu>li>a::before {
+  content: '\f105' !important;
+  font-family: icomoon !important;
+  padding-right: 7px;
+}

@@ -131,6 +131,11 @@
     background: white !important;
     padding: 0 12px;
 }
+
+.menu-item.main-menu-item-2.drop-menu a svg{
+    padding-right: 5px;
+}
+
 .icon-white path {
     fill: white;
 }
@@ -138,5 +143,9 @@
 @media (max-width: 767px) {
     .icon-white path {
         fill: black;
+    }
+
+    div.main-menu.main-menu-219 > .j-menu li.main-menu-item-1>a{
+        color: rgba(0, 0, 0, 1) !important;
     }
 }
